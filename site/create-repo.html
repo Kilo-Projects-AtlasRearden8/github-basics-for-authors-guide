@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>1. Create a Repository — GitHub Basics for Authors</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">GitHub Basics for <span>Authors</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="visually-hidden">Menu</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" fill="currentcolor"/></svg>
+    </button>
+    <nav id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="create-repo.html">1. Create a repo</a>
+      <a href="upload-book.html">2. Upload a book</a>
+      <a href="versions.html">3. Versions</a>
+      <a href="publish-site.html">4. Publish a site</a>
+      <a href="checklist.html">Printable checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+  <div class="section">
+    <h2>1. Create a Repository</h2>
+    <p>A repository (or "repo") is just a folder on GitHub that holds your book
+    files and remembers every change you make.</p>
+
+    <h3>Step 1 — Sign in to GitHub</h3>
+    <ol>
+      <li>Go to github.com and sign in. Create an account if you do not have one
+        — it is free.</li>
+      <li>Click the <strong>+</strong> icon in the top-right corner and choose
+        <strong>New repository</strong>.</li>
+    </ol>
+
+    <h3>Step 2 — Name your repository</h3>
+    <ol>
+      <li><strong>Repository name:</strong> give it a short, clear name, like
+        <code class="code">the-massive-ai-manual</code> or
+        <code class="code">my-first-book</code>. Use lowercase letters,
+        numbers, and hyphens. No spaces.</li>
+      <li><strong>Description</strong> (optional): one sentence, like "The
+        Massive AI Manual by Dylan Asdale — AI explained like a friend would."</li>
+      <li><strong>Public vs. Private:</strong> choose <strong>Public</strong>
+        if anyone should see and download your book. Choose <strong>Private</strong>
+        to keep it to yourself. Either works.</li>
+    </ol>
+
+    <h3>Step 3 — Start it with a README</h3>
+    <p>Check the box <strong>Add a README file</strong>. The README is the first
+    page people see on your repo — a good place to introduce your book.</p>
+
+    <h3>Step 4 — Create it</h3>
+    <p>Click <strong>Create repository</strong>. GitHub takes you to your new
+    repo page. That is it — your book now has a home on GitHub.</p>
+
+    <table>
+      <thead>
+        <tr><th>Thing</th><th>What it is</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Repository</td><td>A folder on GitHub that stores your book files</td></tr>
+        <tr><td>README</td><td>The welcome page of your repo</td></tr>
+        <tr><td>Branch</td><td>A version timeline; <code class="code">main</code> is the default</td></tr>
+        <tr><td>Commit</td><td>A saved snapshot of your files with a message</td></tr>
+      </tbody>
+    </table>
+
+    <p class="tag">Credit: Asdale Dynamics, LLC</p>
+    <p><a class="btn" href="upload-book.html">Next: Upload your book &rarr;</a></p>
+  </div>
+</main>
+
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!expanded));
+    nav.hidden = expanded;
+  });
+</script>
+
+</body>
+</html>

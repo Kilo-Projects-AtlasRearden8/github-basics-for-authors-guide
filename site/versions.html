@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>3. Versions — GitHub Basics for Authors</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">GitHub Basics for <span>Authors</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="visually-hidden">Menu</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" fill="currentcolor"/></svg>
+    </button>
+    <nav id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="create-repo.html">1. Create a repo</a>
+      <a href="upload-book.html">2. Upload a book</a>
+      <a href="versions.html">3. Versions</a>
+      <a href="publish-site.html">4. Publish a site</a>
+      <a href="checklist.html">Printable checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+  <div class="section">
+    <h2>3. Versions</h2>
+    <p>Versions let you keep every draft and edition of your book without
+    overwriting anything. Think of them as labeled snapshots.</p>
+
+    <h3>Option A — Commits (every save)</h3>
+    <p>Every time you upload or edit a file on GitHub, you write a commit
+    message. GitHub saves a snapshot. You can look back at any earlier snapshot
+    and see exactly what changed.</p>
+    <p>To see history:</p>
+    <ol>
+      <li>Open your repo.</li>
+      <li>Click the <strong>commits</strong> link (next to the branch name,
+        above the file list).</li>
+      <li>Click any commit to see what changed and when.</li>
+    </ol>
+    <p>Write short, clear commit messages:</p>
+    <ul>
+      <li><code class="code">Add chapter 1 draft</code></li>
+      <li><code class="code">Fix typos in chapter 3</code></li>
+      <li><code class="code">Update cover image</code></li>
+    </ul>
+
+    <h3>Option B — Tags (labeled versions)</h3>
+    <p>Use tags for big milestones, like "First draft done" or "Version 1.0
+    published."</p>
+    <p>To create a tag:</p>
+    <ol>
+      <li>Open your repo.</li>
+      <li>Click <strong>Code</strong>, then the <strong>Tags</strong> tab (or
+        choose <strong>Releases</strong> from the right sidebar, then
+        <strong>Draft a new release</strong>).</li>
+      <li>Choose <strong>Create a new tag</strong>.</li>
+      <li><strong>Tag version:</strong> type something like <code class="code">v1.0</code>
+        or <code class="code">first-draft</code>.</li>
+      <li><strong>Target:</strong> leave it on <code class="code">main</code>.</li>
+      <li>Click <strong>Create tag</strong>.</li>
+    </ol>
+
+    <h3>Option C — Releases (shareable downloads)</h3>
+    <p>A release is a tag with notes and downloadable files — perfect for
+    sending a finished book to readers.</p>
+    <p>To create a release:</p>
+    <ol>
+      <li>Open your repo.</li>
+      <li>On the right side, click <strong>Releases</strong>, then
+        <strong>Draft a new release</strong>.</li>
+      <li><strong>Tag version:</strong> pick or create a tag, like
+        <code class="code">v1.0</code>.</li>
+      <li><strong>Release title:</strong> something friendly, like "Version 1.0
+        — First Edition".</li>
+      <li><strong>Describe this release:</strong> what changed, like "First
+        complete draft of The Massive AI Manual. Includes chapters 1–12 and the
+        cover."</li>
+      <li>Under <strong>Attach binaries by dropping files</strong>, upload your
+        finished book file (for example, the PDF).</li>
+      <li>Choose <strong>This is the latest release</strong> if it is.</li>
+      <li>Click <strong>Publish release</strong>.</li>
+    </ol>
+    <p>Readers can now download your book from the release page. Older releases
+    stay available forever.</p>
+
+    <h3>Recommended version plan for authors</h3>
+    <table>
+      <thead>
+        <tr><th>Stage</th><th>Tag</th><th>What to do</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>First draft</td><td><code class="code">v0.1-draft</code></td><td>Upload manuscript, tag it</td></tr>
+        <tr><td>Beta readers</td><td><code class="code">v0.5-beta</code></td><td>Incorporate feedback, tag again</td></tr>
+        <tr><td>First edition</td><td><code class="code">v1.0</code></td><td>Publish a release with the PDF</td></tr>
+        <tr><td>Second edition</td><td><code class="code">v2.0</code></td><td>Add new chapters, publish another release</td></tr>
+      </tbody>
+    </table>
+    <p>Old versions never disappear. You can always download an earlier release
+    or look at an earlier commit.</p>
+
+    <p class="tag">Credit: Asdale Dynamics, LLC</p>
+    <p>
+      <a class="btn secondary" href="upload-book.html">&larr; Back: Upload a book</a>
+      <a class="btn" href="publish-site.html">Next: Publish a site &rarr;</a>
+    </p>
+  </div>
+</main>
+
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!expanded));
+    nav.hidden = expanded;
+  });
+</script>
+
+</body>
+</html>

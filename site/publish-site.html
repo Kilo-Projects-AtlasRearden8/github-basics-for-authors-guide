@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>4. Publish a Free Site — GitHub Basics for Authors</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">GitHub Basics for <span>Authors</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="visually-hidden">Menu</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" fill="currentcolor"/></svg>
+    </button>
+    <nav id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="create-repo.html">1. Create a repo</a>
+      <a href="upload-book.html">2. Upload a book</a>
+      <a href="versions.html">3. Versions</a>
+      <a href="publish-site.html">4. Publish a site</a>
+      <a href="checklist.html">Printable checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+  <div class="section">
+    <h2>4. Publish a Free Website (GitHub Pages)</h2>
+    <p>GitHub Pages turns your repository into a free website. Your book gets
+    its own home on the web — no hosting fees, no domain name required.</p>
+    <p>Your site address will be:
+    <code class="code">https://yourusername.github.io/your-repo-name/</code></p>
+
+    <h3>Step 1 — Enable Pages</h3>
+    <ol>
+      <li>Open your repository on GitHub.</li>
+      <li>Click <strong>Settings</strong> (near the top of the repo page).</li>
+      <li>In the left sidebar, click <strong>Pages</strong>.</li>
+      <li>Under <strong>Build and deployment → Source</strong>, choose
+        <strong>Deploy from a branch</strong>.</li>
+      <li>Under <strong>Branch</strong>, choose <code class="code">main</code>
+        and folder <strong>/ (root)</strong>.</li>
+      <li>Click <strong>Save</strong>.</li>
+    </ol>
+
+    <h3>Step 2 — Add a home page</h3>
+    <p>Your site needs an <code class="code">index.html</code> file in the
+    repo. You can write one yourself, or use the ready-made one in this
+    guide&rsquo;s <code class="code">site/</code> folder.</p>
+    <p>To create it directly on GitHub:</p>
+    <ol>
+      <li>In your repo, click <strong>Add file → Create new file</strong>.</li>
+      <li>Name it <code class="code">index.html</code>.</li>
+      <li>Paste in your HTML (see the example below).</li>
+      <li>Commit directly to the <code class="code">main</code> branch.</li>
+    </ol>
+
+    <h3>Step 3 — Wait and visit</h3>
+    <p>GitHub takes a minute or two to build your site. Refresh the Pages
+    section of Settings — you will see a green link like:</p>
+    <pre class="pre">Your site is live at https://yourusername.github.io/your-repo-name/</pre>
+    <p>Click it. Your book is now on the web.</p>
+
+    <h3>Minimal index.html example</h3>
+    <pre class="pre">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;The Massive AI Manual — by Dylan Asdale&lt;/title&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;The Massive AI Manual&lt;/h1&gt;
+  &lt;p&gt;AI explained like a friend would. By Dylan Asdale, Asdale Dynamics, LLC.&lt;/p&gt;
+  &lt;p&gt;&lt;a href="releases"&gt;Download the latest release&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+
+    <h3>Keep it going</h3>
+    <ul>
+      <li>Add more pages (about the book, FAQ, contact) as more .html files.</li>
+      <li>Link to your releases so readers can download the book.</li>
+      <li>Update <code class="code">index.html</code> whenever you publish a
+        new edition.</li>
+    </ul>
+
+    <p class="tag">Credit: Asdale Dynamics, LLC</p>
+    <p>
+      <a class="btn secondary" href="versions.html">&larr; Back: Versions</a>
+      <a class="btn" href="checklist.html">Printable checklist &rarr;</a>
+    </p>
+  </div>
+</main>
+
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!expanded));
+    nav.hidden = expanded;
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GitHub Basics for Authors — Asdale Dynamics, LLC</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Plain English, step-by-step guide for authors: create a GitHub repo, upload a book, track versions, publish a free site.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">GitHub Basics for <span>Authors</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="visually-hidden">Menu</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" fill="currentcolor"/></svg>
+    </button>
+    <nav id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="create-repo.html">1. Create a repo</a>
+      <a href="upload-book.html">2. Upload a book</a>
+      <a href="versions.html">3. Versions</a>
+      <a href="publish-site.html">4. Publish a site</a>
+      <a href="checklist.html">Printable checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+  <div class="hero">
+    <h1>GitHub Basics for Authors</h1>
+    <p>Put your book on GitHub — plain English, step by step. Create a
+    repository, upload your manuscript, track versions, and publish a free
+    website. No programming required.</p>
+    <p class="credit">Written for Dylan Asdale, founder of Asdale Dynamics,
+    LLC (Indiana, formed October 2026) — beginner-friendly AI education,
+    books, guides, and practical tools.</p>
+    <a class="btn" href="checklist.html">Open printable checklist</a>
+  </div>
+
+  <div class="section">
+    <h2>What you will learn</h2>
+    <ol>
+      <li><strong>Create a GitHub repository</strong> — a home for your book</li>
+      <li><strong>Upload your book</strong> — manuscript files, straight from
+        your browser</li>
+      <li><strong>Track versions</strong> — drafts, tags, and releases</li>
+      <li><strong>Publish a free site</strong> — GitHub Pages for your book</li>
+    </ol>
+    <p class="tag">Credit: Asdale Dynamics, LLC</p>
+  </div>
+
+  <div class="section">
+    <h2>Who this is for</h2>
+    <p>You are an author — maybe a nurse turned AI author, maybe a novelist,
+    maybe someone writing their first book. You do not need to be a
+    programmer. You do not need the command line. If you can save a file on
+    your computer, you can do this.</p>
+    <p>You need about 30 minutes and a free GitHub account.</p>
+  </div>
+
+  <div class="section">
+    <h2>Start here</h2>
+    <p>Work through the guides in order, or jump to the part you need:</p>
+    <ul>
+      <li><a href="create-repo.html"><strong>1. Create a repository</strong>
+        — name your repo, add a README, create it</a></li>
+      <li><a href="upload-book.html"><strong>2. Upload a book</strong>
+        — get your manuscript file onto GitHub</a></li>
+      <li><a href="versions.html"><strong>3. Versions</strong>
+        — commits, tags, and releases for drafts and editions</a></li>
+      <li><a href="publish-site.html"><strong>4. Publish a free site</strong>
+        — GitHub Pages so readers can visit your book</a></li>
+      <li><a href="checklist.html"><strong>Printable checklist</strong>
+        — print and check off every step</a></li>
+    </ul>
+  </div>
+</main>
+
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!expanded));
+    nav.hidden = expanded;
+  });
+</script>
+
+</body>
+</html>

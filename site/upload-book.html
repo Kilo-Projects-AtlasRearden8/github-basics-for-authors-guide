@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2. Upload Your Book — GitHub Basics for Authors</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">GitHub Basics for <span>Authors</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="visually-hidden">Menu</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" fill="currentcolor"/></svg>
+    </button>
+    <nav id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="create-repo.html">1. Create a repo</a>
+      <a href="upload-book.html">2. Upload a book</a>
+      <a href="versions.html">3. Versions</a>
+      <a href="publish-site.html">4. Publish a site</a>
+      <a href="checklist.html">Printable checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+  <div class="section">
+    <h2>2. Upload Your Book</h2>
+    <p>You can upload files straight from your browser — no command line needed.</p>
+
+    <h3>Step 1 — Get your book file ready</h3>
+    <p>Save your manuscript as one or more files. Good choices:</p>
+    <ul>
+      <li><code class="code">.docx</code> — Word document</li>
+      <li><code class="code">.pdf</code> — finished, print-ready file</li>
+      <li><code class="code">.md</code> — Markdown (plain text GitHub renders nicely)</li>
+      <li><code class="code">.txt</code> — plain text</li>
+    </ul>
+    <p>If your book is in Google Docs, go to <strong>File → Download → Microsoft
+    Word (.docx)</strong> or <strong>PDF Document (.pdf)</strong> first.</p>
+
+    <h3>Step 2 — Upload</h3>
+    <ol>
+      <li>Open your repository on GitHub.</li>
+      <li>Click the <strong>Add file</strong> button, then <strong>Upload files</strong>.</li>
+      <li>Drag your book file into the box, or click <strong>choose your files</strong>.</li>
+      <li>Below the file list, write a short commit message, like:
+        <span class="pre">Add The Massive AI Manual manuscript (v1 draft)</span></li>
+      <li>Choose <strong>Commit directly to the main branch</strong>.</li>
+      <li>Click <strong>Commit changes</strong>.</li>
+    </ol>
+
+    <h3>Step 3 — Confirm</h3>
+    <p>Your file appears in the repo file list. Click it to view or download it.
+    The commit message and date are saved, so you always know when you uploaded
+    what.</p>
+
+    <h3>Tips</h3>
+    <ul>
+      <li>You can upload multiple files at once (chapters, cover image, reader guide).</li>
+      <li>Files larger than 25 MB should be added another way — ask a helper or
+        use GitHub Desktop.</li>
+      <li>Do not upload passwords, API keys, or personal addresses. Your repo may
+        be public.</li>
+    </ul>
+
+    <p class="tag">Credit: Asdale Dynamics, LLC</p>
+    <p>
+      <a class="btn secondary" href="create-repo.html">&larr; Back: Create a repo</a>
+      <a class="btn" href="versions.html">Next: Versions &rarr;</a>
+    </p>
+  </div>
+</main>
+
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!expanded));
+    nav.hidden = expanded;
+  });
+</script>
+
+</body>
+</html>

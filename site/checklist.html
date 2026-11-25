@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Printable Checklist — Publish Your Book on GitHub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">GitHub Basics for <span>Authors</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="visually-hidden">Menu</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" fill="currentcolor"/></svg>
+    </button>
+    <nav id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="create-repo.html">1. Create a repo</a>
+      <a href="upload-book.html">2. Upload a book</a>
+      <a href="versions.html">3. Versions</a>
+      <a href="publish-site.html">4. Publish a site</a>
+      <a href="checklist.html">Printable checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+  <div class="section checklist">
+    <h2>Printable Checklist: Publish Your Book on GitHub</h2>
+    <div class="meta">
+      <p><strong>Book title:</strong> ____________________________________</p>
+      <p><strong>Repository name:</strong> _______________________________</p>
+      <p><strong>Date started:</strong> __________________________________</p>
+    </div>
+
+    <div class="part">
+      <h3>Part 1 — Create a repository</h3>
+      <ul class="items">
+        <li><input type="checkbox"> I have a free GitHub account and I am signed in</li>
+        <li><input type="checkbox"> I clicked <strong>+ → New repository</strong></li>
+        <li><input type="checkbox"> I gave the repository a short name (lowercase, numbers, hyphens, no spaces)</li>
+        <li><input type="checkbox"> I added a one-sentence description about my book</li>
+        <li><input type="checkbox"> I chose Public or Private</li>
+        <li><input type="checkbox"> I checked <strong>Add a README file</strong></li>
+        <li><input type="checkbox"> I clicked <strong>Create repository</strong></li>
+      </ul>
+    </div>
+
+    <div class="part">
+      <h3>Part 2 — Upload your book</h3>
+      <ul class="items">
+        <li><input type="checkbox"> My manuscript is saved as a file (.docx, .pdf, .md, or .txt)</li>
+        <li><input type="checkbox"> I opened my repository on GitHub</li>
+        <li><input type="checkbox"> I clicked <strong>Add file → Upload files</strong></li>
+        <li><input type="checkbox"> I uploaded my book file(s)</li>
+        <li><input type="checkbox"> I wrote a short commit message (for example: "Add book manuscript v1 draft")</li>
+        <li><input type="checkbox"> I chose <strong>Commit directly to the main branch</strong></li>
+        <li><input type="checkbox"> I clicked <strong>Commit changes</strong></li>
+        <li><input type="checkbox"> I can see my file in the repository file list</li>
+      </ul>
+    </div>
+
+    <div class="part">
+      <h3>Part 3 — Versions</h3>
+      <ul class="items">
+        <li><input type="checkbox"> I looked at the <strong>commits</strong> history of my repo</li>
+        <li><input type="checkbox"> I created a tag for my first milestone (for example <code class="code">v0.1-draft</code>)</li>
+        <li><input type="checkbox"> I created a release (optional) with:</li>
+        <ul class="items" style="margin-left: 0; padding-left: 26px;">
+          <li><input type="checkbox"> A tag version</li>
+          <li><input type="checkbox"> A friendly release title</li>
+          <li><input type="checkbox"> Release notes describing what changed</li>
+          <li><input type="checkbox"> My finished book file attached (for example, the PDF)</li>
+        </ul>
+        <li><input type="checkbox"> I clicked <strong>Publish release</strong></li>
+      </ul>
+    </div>
+
+    <div class="part">
+      <h3>Part 4 — Publish a free website</h3>
+      <ul class="items">
+        <li><input type="checkbox"> I went to <strong>Settings → Pages</strong> in my repository</li>
+        <li><input type="checkbox"> I set the source to branch <code class="code">main</code>, folder <strong>/ (root)</strong></li>
+        <li><input type="checkbox"> I clicked <strong>Save</strong></li>
+        <li><input type="checkbox"> I added an <code class="code">index.html</code> file to my repository</li>
+        <li><input type="checkbox"> I waited for GitHub Pages to build the site</li>
+        <li><input type="checkbox"> I visited my site at <code class="code">https://username.github.io/repo-name/</code></li>
+        <li><input type="checkbox"> My site loads and shows my book information</li>
+      </ul>
+    </div>
+
+    <div class="part">
+      <h3>All done!</h3>
+      <p>Your book now has:</p>
+      <ul class="items" style="margin-bottom: 0;">
+        <li><input type="checkbox" disabled> A home on GitHub</li>
+        <li><input type="checkbox" disabled> A saved history of every change</li>
+        <li><input type="checkbox" disabled> Labeled versions you can return to anytime</li>
+        <li><input type="checkbox" disabled> A free website readers can visit</li>
+      </ul>
+    </div>
+
+    <p class="print-note">
+      Credit: Asdale Dynamics, LLC — beginner-friendly AI education, books, and
+      practical tools. Copyright (c) 2026 Asdale Dynamics, LLC.<br>
+      Full guide: docs/ in this repository. Site: GitHub Pages (free).
+    </p>
+  </div>
+</main>
+
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!expanded));
+    nav.hidden = expanded;
+  });
+</script>
+
+</body>
+</html>
